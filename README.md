@@ -107,3 +107,7 @@ graph TD
 ## 📜 Lisans
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
